@@ -1,0 +1,213 @@
+/* practice.css */
+
+/* 전체 컨테이너 여백 확대 */
+.practice-main {
+    padding: 40px 24px;
+    background-color: var(--bg-color);
+    max-width: 600px;
+    margin: 0 auto;
+    
+    /* 화면이 짧아도 스크롤이 생기도록 최소 높이 설정 */
+    min-height: 100vh; 
+}
+
+/* 1. 타이틀 섹션 */
+.intro-section {
+    margin-bottom: 30px;
+}
+
+.sub-title {
+    font-size: 0.95rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.main-title {
+    font-size: 1.9rem;
+    line-height: 1.35;
+    color: var(--text-color);
+    font-family: 'GmarketSans', sans-serif;
+}
+
+.main-title .highlight {
+    box-shadow: inset 0 -12px 0 rgba(255, 140, 0, 0.15);
+}
+
+/* 2. 탭 버튼 섹션 */
+.tab-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 14px 0;
+    border: none;
+    border-radius: 12px;
+    background-color: #f1f1f1;
+    color: #888;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.tab-btn.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+    box-shadow: 0 4px 10px rgba(255, 140, 0, 0.3);
+}
+
+/* 3. 미션 리스트 제어 */
+.mission-list {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.mission-list.active {
+    display: flex;
+    flex-direction: column;
+    
+    /* [수정 1] 카드 사이 간격을 20px -> 30px로 더 넓게! */
+    gap: 30px; 
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 4. 카드 디자인 */
+.mission-card {
+    background-color: var(--white);
+    border-radius: 20px;
+    padding: 24px 20px; /* 내부 여백도 살짝 키움 */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: center;
+    gap: 16px; /* 아이콘과 글자 사이 간격도 조금 넓힘 */
+    transition: transform 0.2s ease;
+}
+
+.mission-card:active {
+    transform: scale(0.98);
+}
+
+.card-icon {
+    font-size: 2rem;
+    background-color: #FFF4E6;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.card-content {
+    flex-grow: 1;
+    min-width: 0; /* 글자 밀림 방지 */
+}
+
+.card-content h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: #222;
+    font-weight: 700;
+    white-space: normal;
+    word-break: keep-all;
+    line-height: 1.3;
+}
+
+.card-content p {
+    font-size: 0.85rem;
+    color: #777;
+    line-height: 1.4;
+    word-break: keep-all;
+    margin-top: 2px;
+}
+
+.check-btn {
+    background-color: #f5f5f5;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    color: #555;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap; /* 줄바꿈 방지 */
+    flex-shrink: 0;      /* 찌그러짐 방지 */
+}
+
+.check-btn:hover {
+    background-color: #e9e9e9;
+}
+
+/* 5. 하단 격려 섹션 (애니메이션 살리기용 수정) */
+.cheer-section {
+    /* [수정 2] 위쪽 여백을 50px -> 120px로 대폭 늘림 */
+    /* 이렇게 하면 스크롤을 좀 더 내려야 이 섹션이 보여서 애니메이션이 살아납니다. */
+    margin-top: 120px; 
+    
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    text-align: center;
+    
+    /* 아래쪽에도 여유 공간 추가 */
+    margin-bottom: 40px; 
+}
+
+.cheer-section p {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.progress-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.progress-bar {
+    flex-grow: 1;
+    height: 12px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar .fill {
+    height: 100%;
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}
+
+.percent {
+    font-weight: 900;
+    color: var(--primary-color);
+}
+
+/* 스크롤 애니메이션 효과 */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px); /* 움직이는 거리 살짝 증가 */
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

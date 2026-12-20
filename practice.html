@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>작은 실천 - 부산외뚜기</title>
+  <link rel="icon" href="images/favicon_v1.ico" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="header-container">
+      <div>
+        <a href="index.html" class="logo-text-link">
+          <img src="./images/main.png" alt="logo" class="logo-img">
+          <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./introduce.html" class="menu1">소개</a></li>
+          <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+          <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+          <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+          <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+          <li class="dropdown-menu-item">
+            <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+            <div class="dropdown-content">
+              <a href="community_talk.html">기우뚱 대나무숲</a>
+              <a href="community_group.html">벌떡! 반상회</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="user-links">
+        <a href="#">로그인</a>
+        <a href="signup.html">회원가입</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-container">
+      <h1 class="page-title">오늘의 작은 실천</h1>
+
+      <div id="sleep-mode-message" class="sleep-mode-box" style="display: none;">
+        <div class="sleep-icon">🌙</div>
+        <h2>지금은 쉿! 충전할 시간이에요</h2>
+        <p>
+          내일 더 힘차게 일어나기 위해 지금은 잠시 눈을 붙여볼까요?<br>
+          <span class="sleep-time-info">(수면 권장 시간: 밤 11시 ~ 아침 8시)</span>
+        </p>
+      </div>
+
+      <div id="break-mode-message" class="break-mode-box" style="display: none;">
+        <div class="break-icon">☕</div>
+        <h2>잠시 쉬어가는 시간입니다</h2>
+        <p>
+          열심히 달려온 당신, 잠시 숨을 고르세요.<br>
+          따뜻한 차 한 잔 마시며 여유를 즐겨보는 건 어때요?<br>
+          <span class="break-time-info">(저녁 미션은 18시에 오픈됩니다)</span>
+        </p>
+      </div>
+
+      <div id="mission-content-area">
+        <p class="page-subtitle">
+          나의 상태에 딱 맞는 맞춤형 미션이 도착했습니다.<br>
+          <span id="user-status-msg" style="color:#d9534f; font-weight:bold;"></span>
+        </p>
+
+        <div class="diagnosis-control-box">
+          <span class="diagnosis-label">🛠️ 진단 점수 시뮬레이션 :</span>
+          <button onclick="setDifficulty(85)" class="diagnosis-btn btn-high">🔴 고위험 (85점)</button>
+          <button onclick="setDifficulty(50)" class="diagnosis-btn btn-mid">🟡 중위험 (50점)</button>
+          <button onclick="setDifficulty(20)" class="diagnosis-btn btn-low">🟢 저위험 (20점)</button>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-header">
+            <span class="progress-title">🚩 오늘의 실천 달성률</span>
+            <span id="progress-text" class="progress-percent">0%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div id="progress-bar-fill" class="progress-bar-fill" style="width: 0%;"></div>
+          </div>
+          <p class="progress-guide">카드를 클릭해서 미션을 완료해보세요!</p>
+        </div>
+
+        <div id="tab-morning" class="tab-content">
+          <h2 style="margin-top: 30px; color:#333; text-align:center;">
+            ☀️ 상쾌한 아침을 여는 실천
+            <span style="font-size: 0.6em; color: #777; font-weight: normal; vertical-align: middle;">
+              (08:00 ~ 15:00)
+            </span>
+          </h2>
+          <div id="morning-list" class="action-grid" style="margin-top:20px;"></div>
+        </div>
+
+        <div id="tab-evening" class="tab-content" style="display:none;">
+          <h2 style="margin-top: 30px; color:#333; text-align:center;">
+            🌙 평온한 밤을 위한 실천
+            <span style="font-size: 0.6em; color: #777; font-weight: normal; vertical-align: middle;">
+              (18:00 ~ 23:00)
+            </span>
+          </h2>
+          <div id="evening-list" class="action-grid" style="margin-top:20px;"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="social-icon facebook">F</a>
+        <a href="#" class="social-icon blog">Blog</a>
+        <a href="#" class="social-icon channel">Ch</a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

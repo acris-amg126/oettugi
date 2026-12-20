@@ -1,0 +1,199 @@
+/* signup.css */
+
+/* 애니메이션 정의: 아래에서 위로 부드럽게 올라오기 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 스크롤 애니메이션 초기 상태 클래스 */
+.scroll-animate {
+    opacity: 0; /* JS로 클래스 붙으면 애니메이션 실행 */
+}
+
+/* 실제 애니메이션이 동작할 클래스 */
+.scroll-animate.visible {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* 컨테이너 스타일 */
+.signup-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: var(--white);
+    /* 모바일에서는 꽉 차게 보이다가 PC에선 적당한 너비 */
+}
+
+/* 타이틀 영역 */
+.signup-title {
+    font-size: 2rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.signup-desc {
+    text-align: center;
+    color: var(--gray);
+    margin-bottom: 40px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* 폼 그룹 스타일 */
+.form-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+/* 입력 필드 공통 */
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="tel"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* 둥근 모서리 */
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+    font-family: inherit;
+    background-color: #fcfcfc;
+}
+
+/* 입력 필드 포커스 시 효과 */
+.form-group input:focus {
+    border-color: var(--primary-color);
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.1);
+}
+
+/* 버튼이 함께 있는 인풋창 (휴대폰, 인증번호) */
+.input-with-btn {
+    display: flex;
+    gap: 10px;
+}
+
+.input-with-btn input {
+    flex: 1; /* 남은 공간 차지 */
+}
+
+/* 작은 버튼 (인증요청, 확인) */
+.btn-outline {
+    padding: 0 15px;
+    background-color: #fff;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s, color 0.2s;
+    font-size: 0.9rem;
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.btn-outline:disabled {
+    border-color: #ddd;
+    color: #aaa;
+    cursor: not-allowed;
+    background-color: #f5f5f5;
+}
+
+/* 헬퍼 텍스트 */
+.helper-text {
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-top: 5px;
+}
+
+.error-msg {
+    font-size: 0.8rem;
+    color: red;
+    margin-top: 5px;
+    display: none; /* 평소엔 숨김 */
+}
+
+/* 성별 선택 버튼 스타일 */
+.gender-selector {
+    display: flex;
+    gap: 10px;
+}
+
+/* 실제 라디오 버튼은 숨김 */
+.gender-selector input[type="radio"] {
+    display: none;
+}
+
+/* 라벨을 버튼처럼 꾸미기 */
+.gender-btn {
+    flex: 1;
+    padding: 12px 0;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    color: var(--gray);
+    font-weight: 500;
+    transition: all 0.3s;
+    background-color: #fcfcfc;
+}
+
+/* 라디오버튼이 체크되었을 때 인접한 라벨 스타일 변경 */
+.gender-selector input[type="radio"]:checked + .gender-btn {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+    font-weight: 700;
+    box-shadow: 0 4px 6px rgba(255, 140, 0, 0.2);
+}
+
+/* 제출 버튼 영역 */
+.form-submit {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 16px 0;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 900;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #e07b00; /* 조금 더 진한 색 */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>벌떡! 반상회 - 부산외뚜기</title>
+  <link rel="icon" href="images/favicon_v1.ico" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-container">
+      <div>
+        <a href="index.html" class="logo-text-link">
+          <img src="./images/main.png" alt="logo" class="logo-img">
+          <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./introduce.html" class="menu1">소개</a></li>
+          <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+          <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+          <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+          <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+          <li class="dropdown-menu-item">
+            <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+            <div class="dropdown-content">
+              <a href="community_talk.html">기우뚱 대나무숲</a>
+              <a href="community_group.html">벌떡! 반상회</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="user-links">
+        <a href="#">로그인</a>
+        <a href="signup.html">회원가입</a> </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-container">
+        <h1 class="page-title">⚡ 벌떡! 반상회</h1>
+        <p class="page-subtitle">
+            혼자가 힘들다면 함께 일어서요. <br>
+            부산 지역 외뚜기들과 소모임을 만들거나 참여해 보세요.
+        </p>
+
+        <div class="board-top-area">
+            <div class="board-search">
+                <select class="filter-select">
+                    <option>전체</option>
+                    <option>산책/운동</option>
+                    <option>식사/카페</option>
+                    <option>스터디</option>
+                </select>
+                <input type="text" class="search-bar" placeholder="관심 있는 모임을 검색해보세요" style="width: 250px;">
+            </div>
+            <button class="cta-button" style="padding: 10px 20px; font-size: 15px;">✏️ 모임 만들기</button>
+        </div>
+
+        <div class="board-container">
+            <table class="board-table">
+                <thead>
+                    <tr>
+                        <th width="8%">번호</th>
+                        <th width="10%">상태</th>
+                        <th width="10%">지역</th>
+                        <th width="45%">제목</th>
+                        <th width="12%">작성자</th>
+                        <th width="10%">날짜</th>
+                        <th width="5%">조회</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="notice-row">
+                        <td><span class="notice-badge">공지</span></td>
+                        <td>-</td>
+                        <td>전체</td>
+                        <td class="board-title-cell"><a href="#">📢 벌떡! 반상회 이용 수칙 안내 (필독)</a></td>
+                        <td>관리자</td>
+                        <td>2025.10.01</td>
+                        <td>99+</td>
+                    </tr>
+
+                    <tr>
+                        <td>15</td>
+                        <td><span class="status-badge recruiting">모집중</span></td>
+                        <td>부산진구</td>
+                        <td class="board-title-cell">
+                            <a href="#">
+                                <span class="category-tag">[산책]</span> 
+                                이번 주 토요일 시민공원 같이 걸으실 분? (2/4)
+                            </a>
+                        </td>
+                        <td>산책조아</td>
+                        <td>14:30</td>
+                        <td>24</td>
+                    </tr>
+
+                    <tr>
+                        <td>14</td>
+                        <td><span class="status-badge recruiting">모집중</span></td>
+                        <td>북구</td>
+                        <td class="board-title-cell">
+                            <a href="#">
+                                <span class="category-tag">[스터디]</span> 
+                                매일 아침 9시 기상 인증 모임 하실 분 구해요
+                            </a>
+                        </td>
+                        <td>아침형인간</td>
+                        <td>12:10</td>
+                        <td>15</td>
+                    </tr>
+
+                    <tr>
+                        <td>13</td>
+                        <td><span class="status-badge closed">마감</span></td>
+                        <td>부산진구</td>
+                        <td class="board-title-cell">
+                            <a href="#" style="color:#aaa;">
+                                <span class="category-tag">[취미]</span> 
+                                보드게임 카페 가실 분? (완료되었습니다)
+                            </a>
+                        </td>
+                        <td>주사위</td>
+                        <td>2025.11.28</td>
+                        <td>56</td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td><span class="status-badge recruiting">모집중</span></td>
+                        <td>사하구</td>
+                        <td class="board-title-cell">
+                            <a href="#">
+                                <span class="category-tag">[수다]</span> 
+                                다대포 바다 보면서 물멍 때리실 분
+                            </a>
+                        </td>
+                        <td>바다사랑</td>
+                        <td>2025.11.27</td>
+                        <td>32</td>
+                    </tr>
+                     <tr>
+                        <td>11</td>
+                        <td><span class="status-badge review">후기</span></td>
+                        <td>부산진구</td>
+                        <td class="board-title-cell">
+                            <a href="#">
+                                <span class="category-tag">[산책]</span> 
+                                지난주 시민공원 산책 모임 후기입니다!
+                            </a>
+                        </td>
+                        <td>천천히</td>
+                        <td>2025.11.26</td>
+                        <td>88</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="pagination">
+            <a href="#" class="page-btn">&lt;</a>
+            <a href="#" class="page-btn active">1</a>
+            <a href="#" class="page-btn">2</a>
+            <a href="#" class="page-btn">3</a>
+            <a href="#" class="page-btn">&gt;</a>
+        </div>
+
+    </div>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+        <div class="social-links">
+                <a href="#" class="social-icon facebook">F</a>
+                <a href="#" class="social-icon blog">Blog</a>
+                <a href="#" class="social-icon channel">Ch</a>
+            </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+</body>
+</html>

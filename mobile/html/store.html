@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../images/favicon_v1.ico">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/store.css">
+  <title>부산 외뚜기 - 포인트 상점</title>
+</head>
+<body>
+  <header>
+    <div class="main_header">
+      <div class="logo_part"> 
+        <a href="../mobile_index.html">
+          <img src="../../images/main.png" alt="logo_img" class="logo-img">
+          <h1 class="main-text">부산 <span class="main_highlighting">외뚜기</span></h1>
+        </a>
+      </div>
+      <div class="menu_part">
+        <button class="menu_hbg" onclick="toggle_menu()">☰</button>
+      </div>
+    </div>
+    <nav class="sidebar">
+      <div class="auth-area">
+        <div class="auth-actions">
+          <a href="./login.html">로그인</a>
+            <span class="divider">|</span>
+          <a href="./signup.html">회원가입</a>
+        </div>
+      </div>
+      <a href="./introduce.html">👋 소개</a>
+      <a href="./practice.html">🌱 작은 실천</a>
+      <a href="./store.html">🎁 포인트 상점</a>
+      <a href="./ranking.html">🏆 실천 랭킹</a>
+      <a href="./advice.html">💬 마음 상담소</a>
+      <div class="menu-item-group">
+        <button class="menu-link-btn" onclick="toggle_submenu('shelter-submenu', this)">
+          🏠 외뚜기 쉼터<span class="arrow-icon">▼</span>
+        </button>
+        <div id="shelter-submenu" class="submenu">
+            <a href="./community_talk.html">🎋 기우뚱 대나무숲</a>
+            <a href="./community_group.html">⚡ 벌떡! 반상회</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="store-hero scroll-animate">
+        <h2 class="hero-title">나의 포인트</h2>
+        <div class="point-box">
+            <span class="point-value">1,250 P</span>
+            <p class="point-desc">작은 실천으로 모은 마음이에요.</p>
+        </div>
+    </section>
+
+    <section class="store-category scroll-animate delay-1">
+        <div class="category-wrapper">
+            <button class="cat-btn active" data-filter="all">전체</button>
+            <button class="cat-btn" data-filter="convenience">편의점</button>
+            <button class="cat-btn" data-filter="cafe">카페</button>
+            <button class="cat-btn" data-filter="culture">문화생활</button>
+        </div>
+    </section>
+
+    <section class="store-products">
+        <h3 class="section-title scroll-animate">인기 상품</h3>
+        
+        <div class="product-grid">
+            <div class="product-card scroll-animate" data-category="convenience">
+                <div class="img-placeholder">
+                    <img src="../img/GS.jpg" alt="상품이미지" class="temp-img">
+                </div>
+                <div class="product-info">
+                    <span class="brand">GS25</span>
+                    <h4 class="name">모바일 상품권 3천원</h4>
+                    <p class="price">3,000 P</p>
+                </div>
+            </div>
+
+            <div class="product-card scroll-animate delay-1" data-category="cafe">
+                <div class="img-placeholder">
+                    <img src="../img/Starbucks.jpg" alt="상품이미지" class="temp-img">
+                </div>
+                <div class="product-info">
+                    <span class="brand">스타벅스</span>
+                    <h4 class="name">아이스 아메리카노 T</h4>
+                    <p class="price">4,500 P</p>
+                </div>
+            </div>
+
+            <div class="product-card scroll-animate" data-category="convenience">
+                <div class="img-placeholder">
+                    <img src="../img/Vita.jpeg" alt="상품이미지" class="temp-img">
+                </div>
+                <div class="product-info">
+                    <span class="brand">CU</span>
+                    <h4 class="name">비타500</h4>
+                    <p class="price">1,000 P</p>
+                </div>
+            </div>
+
+            <div class="product-card scroll-animate delay-1" data-category="cafe">
+                <div class="img-placeholder">
+                    <img src="../img/Mega.webp" alt="상품이미지" class="temp-img">
+                </div>
+                <div class="product-info">
+                    <span class="brand">메가커피</span>
+                    <h4 class="name">아이스티 (복숭아)</h4>
+                    <p class="price">3,000 P</p>
+                </div>
+            </div>
+
+            <div class="product-card scroll-animate" data-category="culture">
+                <div class="img-placeholder">
+                    <img src="../img/CGV.png" alt="상품이미지" class="temp-img">
+                </div>
+                <div class="product-info">
+                    <span class="brand">CGV</span>
+                    <h4 class="name">영화 관람권 (주중)</h4>
+                    <p class="price">11,000 P</p>
+                </div>
+            </div>
+
+             <div class="product-card scroll-animate delay-1" data-category="culture">
+                <div class="img-placeholder">
+                    <img src="../img/Kyobo.png" alt="상품이미지" class="temp-img">
+                </div>
+                <div class="product-info">
+                    <span class="brand">교보문고</span>
+                    <h4 class="name">도서 교환권 1만원권</h4>
+                    <p class="price">10,000 P</p>
+                </div>
+            </div>
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="facebook">
+          <img src="../../images/facebook.svg" alt="facebook" class="facebook-img">
+        </a>
+        <a href="#" class="blog">
+          <img src="../../images/naver_blog.svg" alt="blog" class="blog-img">
+        </a>
+        <a href="#" class="kakao">
+          <img src="../../images/kakao.svg" alt="kakao" class="kakao-img">
+        </a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/store.js"></script>
+</body>
+</html>

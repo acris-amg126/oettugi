@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>기우뚱 대나무숲 - 부산외뚜기</title>
+    <link rel="icon" href="images/favicon_v1.ico" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div>
+                <a href="index.html" class="logo-text-link">
+                    <img src="./images/main.png" alt="logo" class="logo-img">
+                    <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="./introduce.html" class="menu1">소개</a></li>
+                    <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+                    <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+                    <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+                    <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+                    <li class="dropdown-menu-item">
+                        <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+                        <div class="dropdown-content">
+                            <a href="community_talk.html">기우뚱 대나무숲</a>
+                            <a href="community_group.html">벌떡! 반상회</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="user-links">
+                <a href="#">로그인</a>
+                <a href="signup.html">회원가입</a>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main class="board-background">
+        <div class="page-container">
+
+            <div class="board-header">
+                <h1 class="board-title">🎋 기우뚱 대나무숲</h1>
+                <p class="board-subtitle">
+                    혼자가 아니에요.<br>
+                    지금까지 <span class="heart-count">1,402개</span>의 따뜻한 마음이 이곳에 모였어요.
+                </p>
+                <button class="write-note-btn">📝 내 마음 한 조각 붙이기</button>
+            </div>
+
+            <div class="masonry-container">
+
+                <div class="note-card note-yellow">
+                    <div class="pin-image"></div>
+                    <p class="note-text">
+                        오늘 처음으로 도서관에 다녀왔어요.
+                        사람들이 많아서 조금 무서웠지만,
+                        책 냄새를 맡으니까 마음이 편해지더라고요.
+                        내일도 갈 수 있겠죠?
+                    </p>
+                    <div class="note-footer">
+                        <span class="note-date">방금 전</span>
+                        <div class="note-stickers">
+                            <span class="sticker" onclick="addSticker(this)">🩹 2</span>
+                            <span class="sticker" onclick="addSticker(this)">🌻 5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="note-card note-pink">
+                    <div class="pin-image"></div>
+                    <p class="note-text">
+                        그냥 아무 이유 없이 우울한 날이네요.
+                        다들 열심히 사는 것 같은데 나만 멈춰있는 기분...
+                        그래도 여기서 비슷한 분들 글 보며 위로받고 가요.
+                    </p>
+                    <div class="note-footer">
+                        <span class="note-date">30분 전</span>
+                        <div class="note-stickers">
+                            <span class="sticker" onclick="addSticker(this)">🫂 12</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="note-card note-blue">
+                    <div class="pin-image"></div>
+                    <p class="note-text">
+                        작은 실천 미션 '물 마시기' 완료!
+                        별거 아니지만 뿌듯하다 ㅋㅋ
+                    </p>
+                    <div class="note-footer">
+                        <span class="note-date">1시간 전</span>
+                        <div class="note-stickers">
+                            <span class="sticker" onclick="addSticker(this)">👍 8</span>
+                            <span class="sticker" onclick="addSticker(this)">🔥 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="note-card note-green">
+                    <div class="pin-image"></div>
+                    <p class="note-text">
+                        밤낮 바꾸기 프로젝트 3일차 실패... ㅠㅠ
+                        다시 오뚜기처럼 일어나보자.
+                        오늘 밤엔 꼭 일찍 자야지.
+                    </p>
+                    <div class="note-footer">
+                        <span class="note-date">3시간 전</span>
+                        <div class="note-stickers">
+                            <span class="sticker" onclick="addSticker(this)">💪 7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="note-card note-yellow">
+                    <div class="pin-image"></div>
+                    <p class="note-text">
+                        창문 열었는데 바람이 너무 시원해요.
+                        여러분도 지금 창문 한번 열어보세요!
+                    </p>
+                    <div class="note-footer">
+                        <span class="note-date">5시간 전</span>
+                        <div class="note-stickers">
+                            <span class="sticker" onclick="addSticker(this)">🌬️ 4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="note-card note-white">
+                    <div class="pin-image"></div>
+                    <p class="note-text">
+                        가족이랑 말 한마디 안 한 지 일주일째.
+                        먼저 말을 걸어보고 싶은데 입이 안 떨어진다.
+                        내일 아침엔 '잘 잤어?'라고 해볼까.
+                    </p>
+                    <div class="note-footer">
+                        <span class="note-date">어제</span>
+                        <div class="note-stickers">
+                            <span class="sticker" onclick="addSticker(this)">💌 15</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="social-links">
+                <a href="#" class="social-icon facebook">F</a>
+                <a href="#" class="social-icon blog">Blog</a>
+                <a href="#" class="social-icon channel">Ch</a>
+            </div>
+            <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function addSticker(element) {
+            let text = element.innerText;
+            let parts = text.split(' ');
+            let icon = parts[0];
+            let count = parseInt(parts[1]) || 0;
+            count++;
+            element.innerText = icon + ' ' + count;
+            element.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>

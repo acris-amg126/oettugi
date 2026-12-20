@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../images/favicon_v1.ico">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/community_talk.css">
+  <title>부산 외뚜기 - 기우뚱 대나무숲</title>
+</head>
+<body>
+  <header>
+    <div class="main_header">
+      <div class="logo_part"> 
+        <a href="../mobile_index.html">
+          <img src="../../images/main.png" alt="logo_img" class="logo-img">
+          <h1 class="main-text">부산 <span class="main_highlighting">외뚜기</span></h1>
+        </a>
+      </div>
+      <div class="menu_part">
+        <button class="menu_hbg" onclick="toggle_menu()">☰</button>
+      </div>
+    </div>
+    <nav class="sidebar">
+      <div class="auth-area">
+        <div class="auth-actions">
+          <a href="./login.html">로그인</a>
+            <span class="divider">|</span>
+          <a href="./signup.html">회원가입</a>
+        </div>
+      </div>
+      <a href="./introduce.html">👋 소개</a>
+      <a href="./practice.html">🌱 작은 실천</a>
+      <a href="./store.html">🎁 포인트 상점</a>
+      <a href="./ranking.html">🏆 실천 랭킹</a>
+      <a href="./advice.html">💬 마음 상담소</a>
+      <div class="menu-item-group">
+        <button class="menu-link-btn" onclick="toggle_submenu('shelter-submenu', this)">
+          🏠 외뚜기 쉼터<span class="arrow-icon">▼</span>
+        </button>
+      </div> <div id="shelter-submenu" class="submenu">
+        <a href="./community_talk.html">🎋 기우뚱 대나무숲</a>
+        <a href="./community_group.html">⚡ 벌떡! 반상회</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-section scroll-element">
+        <h2 class="intro-title">
+            마음속 이야기를<br>
+            <span class="highlight">기우뚱</span> 털어놓으세요
+        </h2>
+        <p class="intro-desc">
+            아무도 모르는 우리만의 대나무숲.<br>
+            익명으로 전하는 진심, 여기서 시작됩니다.
+        </p>
+    </section>
+
+    <section class="notice-card scroll-element">
+        <div class="card-icon">📢</div>
+        <div class="card-content">
+            <h3>대나무숲 이용 수칙</h3>
+            <p>비방, 욕설, 광고는 <strong>삭제 및 제제</strong>될 수 있어요. 따뜻한 위로만 남겨주세요.</p>
+        </div>
+    </section>
+
+    <section class="post-list-container">
+        <div class="section-header scroll-element">
+            <h3>최신 외침 🎋</h3>
+            <a href="#" class="view-all">전체보기 ></a>
+        </div>
+
+        <article class="post-card scroll-element delay-1">
+            <span class="post-tag">#고민있어요</span>
+            <h4 class="post-title">오늘따라 유난히 밖이 무섭네요</h4>
+            <p class="post-preview">나가야 하는데 현관문 잡고 10분째 서성이고 있어요. 다들 이럴 때 어떻게 용기 내나요?</p>
+            <div class="post-meta">
+                <span class="time">10분 전</span>
+                <span class="likes">❤️ 12</span>
+                <span class="comments">💬 23</span>
+            </div>
+        </article>
+
+        <article class="post-card scroll-element delay-2">
+            <span class="post-tag">#작은성공</span>
+            <h4 class="post-title">편의점 다녀오기 성공!</h4>
+            <p class="post-preview">별거 아니라고 생각할 수 있지만 저한테는 큰 도전이었어요! 헤헤 알바생한테 인사도 했어요!</p>
+            <div class="post-meta">
+                <span class="time">1시간 전</span>
+                <span class="likes">❤️ 45</span>
+                <span class="comments">💬 11</span>
+            </div>
+        </article>
+
+        <article class="post-card scroll-element delay-3">
+            <span class="post-tag">#책추천</span>
+            <h4 class="post-title">요즘 읽고 있는 책 추천</h4>
+            <p class="post-preview">제가 요즘 읽고 있는 책인데 내용이 외뚜기분들께 도움이 될 것 같아 이렇게 글 작성해보았습니다.</p>
+            <div class="post-meta">
+                <span class="time">3시간 전</span>
+                <span class="likes">❤️ 8</span>
+                <span class="comments">💬 2</span>
+            </div>
+        </article>
+    </section>
+
+    <button class="fab-write" aria-label="글쓰기">
+        ✏️
+    </button>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="facebook">
+          <img src="../../images/facebook.svg" alt="facebook" class="facebook-img">
+        </a>
+        <a href="#" class="blog">
+          <img src="../../images/naver_blog.svg" alt="blog" class="blog-img">
+        </a>
+        <a href="#" class="kakao">
+          <img src="../../images/kakao.svg" alt="kakao" class="kakao-img">
+        </a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/community_talk.js"></script>
+</body>
+</html>

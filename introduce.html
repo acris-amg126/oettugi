@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>소개 - 부산외뚜기</title>
+    <link rel="icon" href="images/favicon_v1.ico" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div>
+                <a href="index.html" class="logo-text-link">
+                    <img src="./images/main.png" alt="logo" class="logo-img">
+                    <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="./introduce.html" class="menu1">소개</a></li>
+                    <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+                    <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+                    <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+                    <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+                    <li class="dropdown-menu-item">
+                        <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+                        <div class="dropdown-content">
+                            <a href="community_talk.html">기우뚱 대나무숲</a>
+                            <a href="community_group.html">벌떡! 반상회</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="user-links">
+                <a href="#">로그인</a>
+                <a href="signup.html">회원가입</a>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-container">
+
+            <div class="intro-header">
+                <h1 class="page-title">외뚜기 쉼터 가이드</h1>
+                <p class="page-subtitle">
+                    넘어져도 다시 일어나는 오뚜기처럼, 당신의 새로운 시작을 응원합니다.
+                </p>
+            </div>
+
+            <div class="intro-tabs">
+                <button class="intro-tab-btn active" onclick="openTab(event, 'tab-intro')">외뚜기 쉼터 소개</button>
+                <button class="intro-tab-btn" onclick="openTab(event, 'tab-point')">실천 포인트 제도</button>
+            </div>
+
+            <div id="tab-intro" class="intro-tab-content active">
+
+                <div class="brand-story-box">
+                    <div class="story-text">
+                        <h3><span class="highlight">외뚜기</span>란?</h3>
+                        <p>
+                            부산광역시 은둔형 외톨이(히키코모리) 분들이 안전하고 편안한 공간에서<br>
+                            자신만의 속도로 세상과 다시 연결될 수 있도록 지원하는 온택트 쉼터입니다.<br><br>
+                            우리는 경쟁이나 부담 없이, 오직 <strong>'나'</strong>에게만 집중할 수 있는<br>
+                            따뜻한 디지털 공간을 지향합니다.
+                        </p>
+                    </div>
+                    <div class="story-img">
+                        <img src="./images/main.png" alt="외뚜기 캐릭터">
+                    </div>
+                </div>
+
+                <h3 class="section-title">주요 활동 프로그램</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="icon-circle"><i class="fas fa-check"></i></div>
+                        <h4>작은 실천</h4>
+                        <p>매일 성취 가능한 작은 미션을 수행하며 자신감을 회복합니다.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-circle"><i class="fas fa-trophy"></i></div>
+                        <h4>실천 랭킹</h4>
+                        <p>어제의 나보다 성장한 모습을 기록하며 동기부여를 받습니다.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-circle"><i class="fas fa-store"></i></div>
+                        <h4>포인트 상점</h4>
+                        <p>노력으로 모은 포인트로 나를 위한 따뜻한 선물을 교환합니다.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-circle"><i class="fas fa-robot"></i></div>
+                        <h4>즉석 상담</h4>
+                        <p>답답할 때 언제든 AI 및 전문가와 마음을 나눌 수 있습니다.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-circle"><i class="fas fa-tree"></i></div>
+                        <h4>기우뚱 대나무숲</h4>
+                        <p>익명으로 속마음을 털어놓고 서로의 아픔에 공감합니다.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-circle"><i class="fas fa-users"></i></div>
+                        <h4>벌떡! 반상회</h4>
+                        <p>비슷한 고민을 가진 동료들과 함께 세상 밖으로 나아갑니다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-point" class="intro-tab-content">
+
+                <div class="point-header-box warm-banner">
+                    <div class="banner-icon">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                    <div class="banner-content">
+                        <h3>당신의 노력이 <span>'증표'</span>가 됩니다</h3>
+                        <p>'작은 실천'을 통해 모인 포인트는 단순한 점수가 아닙니다.<br>
+                            당신이 세상으로 나아가는 <strong>소중한 발자국</strong>입니다.</p>
+                    </div>
+                </div>
+
+                <h3 class="section-title">외뚜기의 성장 여정</h3>
+                <div class="journey-steps">
+                    <div class="step-card">
+                        <span class="step-badge">1단계</span>
+                        <img src="./images/Room_in.png" alt="1단계" class="step-img">
+                        <h4>방 안의 외뚜기</h4>
+                        <p class="points">0 ~ 500 P</p>
+                        <p class="desc">자신을 마주하는 시간</p>
+                    </div>
+                    <div class="step-arrow">▶</div>
+
+                    <div class="step-card">
+                        <span class="step-badge">2단계</span>
+                        <img src="./images/Door_front.png" alt="2단계" class="step-img">
+                        <h4>문 앞의 외뚜기</h4>
+                        <p class="points">501 ~ 1,000 P</p>
+                        <p class="desc">용기 내어 문고리를 잡는 순간</p>
+                    </div>
+                    <div class="step-arrow">▶</div>
+
+                    <div class="step-card">
+                        <span class="step-badge">3단계</span>
+                        <img src="./images/One_Step.png" alt="3단계" class="step-img">
+                        <h4>한 걸음 외뚜기</h4>
+                        <p class="points">1,001 ~ 2,000 P</p>
+                        <p class="desc">세상 밖으로 내딛는 첫 발</p>
+                    </div>
+                    <div class="step-arrow">▶</div>
+
+                    <div class="step-card">
+                        <span class="step-badge">4단계</span>
+                        <img src="./images/Walking.png" alt="4단계" class="step-img">
+                        <h4>산책하는 외뚜기</h4>
+                        <p class="points">2,001 ~ 3,500 P</p>
+                        <p class="desc">주변을 둘러보는 여유</p>
+                    </div>
+                    <div class="step-arrow">▶</div>
+
+                    <div class="step-card">
+                        <span class="step-badge">5단계</span>
+                        <img src="./images/Meet_again.png" alt="5단계" class="step-img">
+                        <h4>다시 만난 외뚜기</h4>
+                        <p class="points">3,501 ~ 7,500 P</p>
+                        <p class="desc">세상과 다시 눈을 맞추는 시간</p>
+                    </div>
+                    <div class="step-arrow">▶</div>
+
+                    <div class="step-card highlight">
+                        <span class="step-badge">최종</span>
+                        <img src="./images/Re_StandUp.png" alt="6단계" class="step-img">
+                        <h4>다시 일어선 외뚜기</h4>
+                        <p class="points">7,501 P 이상</p>
+                        <p class="desc">오뚜기처럼 우뚝 선 당신</p>
+                    </div>
+                </div>
+
+                <div class="point-info-container">
+                    <div class="info-box earn">
+                        <h3><i class="fas fa-plus-circle"></i> 포인트 얻기</h3>
+                        <ul>
+                            <li>
+                                <strong>일일 출석</strong>
+                                <span>매일 방문 시 <b>+1 P</b></span>
+                            </li>
+                            <li>
+                                <strong>작은 실천 완료</strong>
+                                <span>미션 성공 시 <b>+5 ~ 20 P</b></span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="info-box use">
+                        <h3><i class="fas fa-minus-circle"></i> 포인트 쓰기</h3>
+                        <ul>
+                            <li>
+                                <strong>포인트 상점</strong>
+                                <span>기프티콘, 상품 등으로 교환</span>
+                            </li>
+                            <li>
+                                <strong>성취감 확인</strong>
+                                <span>랭킹을 통해 성장 기록 확인</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="start-today-section">
+                <div class="cta-content">
+                    <div class="cta-text-group">
+                        <p class="sub-text">망설이지 마세요, 지금이 바로 그 순간입니다.</p>
+                        <h2 class="main-title">일어설 준비 되셨나요?</h2>
+                        <p class="desc-text">외뚜기가 당신의 든든한 페이스메이커가 되어드릴게요.</p>
+
+                        <a href="signup.html" class="start-btn">
+                            회원가입 하고 시작하기 <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                    <div class="cta-image-group">
+                        <img src="./images/favicon_v1.ico" alt="외뚜기 캐릭터" class="floating-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <span>부산광역시 은둔형 외톨이 지원센터</span>
+            <span>&copy; 2025 외뚜기. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+
+            // 모든 탭 내용 숨김
+            tabcontent = document.getElementsByClassName("intro-tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove('active');
+            }
+
+            // 모든 탭 버튼 비활성화 상태로 변경
+            tablinks = document.getElementsByClassName("intro-tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+
+            // 선택된 탭 내용 보이기 및 버튼 활성화
+            document.getElementById(tabName).style.display = "block";
+
+            // 약간의 딜레이 후 opacity 효과 적용 (부드럽게)
+            setTimeout(() => {
+                document.getElementById(tabName).classList.add('active');
+            }, 10);
+
+            evt.currentTarget.className += " active";
+        }
+    </script>
+</body>
+
+</html>

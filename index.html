@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <script>
+    // 모바일 기기 체크 후
+    var isMobile = /Android|iPhone/i.test(navigator.userAgent);
+
+    // 모바일이면 모바일 뷰로 이동
+    if (isMobile) {
+        window.location.href = "./mobile/mobile_index.html";
+    }
+  </script>
+
+  <!-- 기본 내용--!>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- favicon 설정 --!>
+  <link rel="icon" href="images/favicon_v1.ico"/>
+
+  <!-- 외부 파일 연결 --!>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 페이지 제목 --!>
+  <title>부산 외뚜기</title>
+
+</head>
+
+<body>
+  <!-- 상단 메뉴--!>
+  <header class="main-header">
+    <div class="header-container">
+      <div>
+        <a href="index.html" class="logo-text-link">
+          <img src="./images/main.png" alt="logo" class="logo-img">
+          <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./introduce.html" class="menu1">소개</a></li>
+          <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+          <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+          <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+          <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+          <li class="dropdown-menu-item">
+            <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+            <div class="dropdown-content">
+              <a href="community_talk.html">기우뚱 대나무숲</a>
+              <a href="community_group.html">벌떡! 반상회</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="user-links">
+        <a href="#">로그인</a>
+        <a href="signup.html">회원가입</a> </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 본문 --!>
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>잘 찾아오셨어요!</h1>
+          <h1>일어나요,</h1>
+          <h2>항상 다시 일어나는 오뚜기처럼</h2>
+          <p class="quote">"넘어질 수 있습니다. 하지만 중요한 건 다시 일어서는 마음이에요"</p>
+          <p class="quote">"넘어져 본 사람만이 일어서는 법을 배울 수 있어요"</p>
+          <p class="quote">"한번 더 일어서는 그 순간 이미 당신은 강해졌어요"</p>
+          <p class="description">안녕하세요, 부산광역시 은둔형 외톨이를 위한 쉼터 '외뚜기'입니다.</p>
+                    
+          <a href="./introduce.html" class="cta-button">더 자세히 둘러보기</a>
+        </div>
+        <div class="hero-image">
+          <img src="./images/wake_up.png" alt="illustration">
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="features-container">
+        <a href="./practice.html" class="feature-card">
+          <div class="card-icon">🌱</div>
+          <h3>작은 실천</h3>
+          <p>오늘의 작은 미션을 확인하고<br>포인트를 쌓아보세요.</p>
+        </a>
+        <a href="store.html" class="feature-card">
+          <div class="card-icon">🎁</div>
+          <h3>포인트 상점</h3>
+          <p>모은 포인트로 커피, 음료 등<br>기프티콘을 구매해 보세요.</p>
+        </a>
+
+        <a href="./ranking.html" class="feature-card">
+          <div class="card-icon">🏆</div>
+          <h3>실천 랭킹</h3>
+          <p>다른 외뚜기들과 함께<br>선한 영향력을 나눠보세요.</p>
+        </a>
+        <a href="./advice.html" class="feature-card">
+          <div class="card-icon">💬</div>
+          <h3>즉석 상담</h3>
+          <p>누군가와 이야기하고 싶을 때<br>부담 없이 문을 두드려주세요.</p>
+        </a>
+        <a href="community_talk.html" class="feature-card">
+          <div class="card-icon">🎋</div>
+          <h3>기우뚱 대나무숲</h3>
+          <p>흔들리는 마음을 털어놓고<br>서로 위로를 주고받아요.</p>
+        </a>
+
+        <a href="community_group.html" class="feature-card">
+          <div class="card-icon">⚡</div>
+          <h3>벌떡! 반상회</h3>
+          <p>혼자가 아니에요.<br>함께 힘을 모아 일어나요.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 하단 정보 --!>
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="social-icon facebook">F</a>
+        <a href="#" class="social-icon blog">Blog</a>
+        <a href="#" class="social-icon channel">Ch</a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+    
+  <script src="script.js"></script>
+</body>
+
+</html>

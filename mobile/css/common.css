@@ -1,0 +1,267 @@
+/* 1. 굵은 글씨용 (Bold 파일 연결) */
+@font-face {
+    font-family: 'GmarketSans';
+    src: url('../../GmarketSansTTF/GmarketSansTTFBold.ttf') format('truetype'); 
+    font-weight: 900; /* 중요: 700이라고 쓰면 이 파일을 써라! */
+    font-style: normal;
+}
+
+/* 2. 일반 글씨용 */
+@font-face {
+    font-family: 'GmarketSans';
+    src: url('../../GmarketSansTTF/GmarketSansTTFMedium.ttf') format('truetype');
+    font-weight: 400; /* 중요: 400(기본)이라고 쓰면 이 파일을 써라! */
+    font-style: normal;
+}
+
+/* 색상 상수 선언 */
+:root {
+    --primary-color: #FF8C00;
+    --text-color: #333333;
+    --bg-color: #FAFAFA;
+    --white: #FFFFFF;
+    --gray: #888888;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'GmarketSans', "sans-serif";
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+    /* 모바일 가로 스크롤 방지 */
+    overflow-x: hidden; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header 상단 고정 */
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    z-index: 1000;
+    padding: 0 1rem;
+}
+
+.main_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.logo_part a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-img {
+    height: 32px; /* 로고 크기 조절 */
+    width: auto;
+}
+
+.main-text {
+    font-size: 1.3rem;
+    font-weight: 900;
+    font-style: italic;
+    color: #003366;
+}
+
+.main_highlighting {
+    color: var(--primary-color);
+}
+
+/* [햄버거 버튼] */
+.menu_hbg {
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+/* [사이드바 (네비게이션)] */
+.sidebar {
+    position: fixed;
+    top: 60px; /* 헤더 높이만큼 띄움 */
+    right: -100%; /* 화면 밖으로 숨김 */
+    width: 250px;
+    height: calc(100vh - 60px);
+    background-color: var(--white);
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+    transition: right 0.8s ease-in-out; /* 부드러운 슬라이드 효과 */
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    z-index: 999;
+}
+
+/* 사이드바가 활성화되었을 때 클래스 */
+.sidebar.active {
+    right: 0;
+}
+
+.sidebar a {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.sidebar a:hover {
+    color: var(--primary-color);
+}
+
+/* [사이드바 상단 로그인 영역] */
+.auth-area {
+    padding: 5px;
+    margin-bottom: 30px; /* 아래 메뉴들과 간격 벌리기 */
+    text-align: center; /* 가운데 정렬 */
+    border-radius: 7px 7px 7px 7px;
+}
+
+.auth-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* 로그인과 회원가입 사이 간격 */
+}
+
+/* 로그인/회원가입 글자 스타일 */
+.auth-actions a {
+    font-size: 0.95rem;
+    font-weight: 600; /* 좀 더 잘 보이게 굵게 */
+    color: #555;
+    border-bottom: none; /* 기존 사이드바 a 태그의 밑줄 제거 */
+    padding: 5px 10px; /* 터치 영역 확보 */
+}
+
+/* 마우스 올렸을 때 */
+.auth-actions a:hover {
+    color: var(--primary-color);
+}
+
+/* 가운데 구분선 (|) */
+.divider {
+    color: #ccc;
+    font-size: 0.8rem;
+}
+
+/* [하위 메뉴를 감싸는 그룹] */
+.menu-item-group {
+    border-bottom: 1px solid #eee;
+}
+
+/* [상위 메뉴 버튼 스타일] - 기존 a 태그와 비슷하게 만듦 */
+.menu-link-btn {
+    width: 100%;
+    padding: 15px 0;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between; /* 글자와 화살표 양끝 정렬 */
+    align-items: center;
+    font-family: inherit; /* 폰트 상속 */
+}
+
+.menu-link-btn:hover {
+    color: var(--primary-color);
+}
+
+/* [화살표 아이콘 애니메이션] */
+.arrow-icon {
+    font-size: 0.8rem;
+    transition: transform 0.9s; /* 부드러운 회전 */
+}
+
+/* 메뉴가 열렸을 때 화살표 뒤집기 */
+.menu-link-btn.open .arrow-icon {
+    transform: rotate(180deg);
+}
+
+/* [하위 메뉴 영역 (애니메이션 적용)] */
+.submenu {
+    max-height: 0; /* 높이를 0으로 해서 내용을 숨김 */
+    overflow: hidden; /* 높이가 0일 때 삐져나온 내용 가리기 */
+    opacity: 0; /* 투명하게 시작 */
+    
+    background-color: #f9f9f9;
+    padding-left: 20px;
+    
+    /* [핵심] 높이와 투명도가 변할 때 0.4초 동안 부드럽게 변함 */
+    transition: max-height 0.9s ease-in-out, opacity 0.9s ease-in-out;
+}
+
+/* [활성화되었을 때 스타일] */
+.submenu.active {
+    /* 충분히 넉넉한 높이를 줍니다. (내용물보다 커야 함) */
+    max-height: 300px; 
+    opacity: 1; /* 불투명하게 (보이게) */
+}
+
+/* 링크 스타일은 그대로 유지 */
+.submenu a {
+    display: block;
+    padding: 12px 0; /* 터치하기 좋게 간격 조정 */
+    font-size: 0.95rem;
+    color: #555;
+    border-bottom: 1px solid #eee; /* 구분선 추가 */
+}
+
+main {
+    min-height: 80vh; /* footer 바닥 배치 위함 */
+    padding: 20px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links {
+    display: flex;
+    gap: 7px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.2s;
+}
+
+.social-links img:hover {
+    transform: scale(1.1);
+}
+
+.copyright {
+    font-size: 0.7rem;
+    color: #aaa;
+}

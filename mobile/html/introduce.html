@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../images/favicon_v1.ico">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/index.css">
+  <link rel="stylesheet" href="../css/introduce.css">
+  <title>부산 외뚜기 - 소개</title>
+</head>
+<body>
+  <header>
+    <div class="main_header">
+      <div class="logo_part"> 
+        <a href="../mobile_index.html">
+          <img src="../../images/main.png" alt="logo_img" class="logo-img">
+          <h1 class="main-text">부산 <span class="main_highlighting">외뚜기</span></h1>
+        </a>
+      </div>
+      <div class="menu_part">
+        <button class="menu_hbg" onclick="toggle_menu()">☰</button>
+      </div>
+    </div>
+    <nav class="sidebar">
+      <div class="auth-area">
+        <div class="auth-actions">
+          <a href="./login.html">로그인</a>
+            <span class="divider">|</span>
+          <a href="./signup.html">회원가입</a>
+        </div>
+      </div>
+      <a href="./introduce.html">👋 소개</a>
+      <a href="./practice.html">🌱 작은 실천</a>
+      <a href="./store.html">🎁 포인트 상점</a>
+      <a href="./ranking.html">🏆 실천 랭킹</a>
+      <a href="./advice.html">💬 마음 상담소</a>
+      <div class="menu-item-group">
+        <button class="menu-link-btn" onclick="toggle_submenu('shelter-submenu', this)">
+          🏠 외뚜기 쉼터<span class="arrow-icon">▼</span>
+        </button>
+  
+        <div id="shelter-submenu" class="submenu">
+          <a href="./community_talk.html">🎋 기우뚱 대나무숲</a>
+          <a href="./community_group.html">⚡ 벌떡! 반상회</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-section hero-section scroll-animate">
+      <div class="hero-content">
+        <span class="badge">Rise again together!</span>
+        <h2 class="main-title">넘어져도 다시 일어서는<br>당신의 회복 탄력성</h2>
+        <p class="description">
+          부산 외뚜기는 세상 밖으로 한 걸음 내딛는<br>
+          여러분의 용기 있는 시작을 함께합니다.<br>
+          혼자가 아닌, 우리로서 서로를 지탱해 주세요.
+        </p>
+      </div>
+    </section>
+
+    <section class="intro-section feature-section scroll-animate">
+      <div class="section-title-area">
+        <h3 class="section-header">Change</h3>
+        <p class="section-desc">변화는 아주 작은 습관에서 시작됩니다.</p>
+      </div>
+      
+      <div class="card-container">
+        <a href="./practice.html" class="info-card link-type">
+          <div class="card-icon">🌱</div>
+          <h4>작은 실천</h4>
+          <p>
+            '이불 개기', '물 한 잔 마시기' 등<br>
+            부담 없는 데일리 미션을 수행하며<br>
+            성취감을 쌓아갑니다.
+          </p>
+          <span class="more-link">보러 가기 &gt;</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="intro-section feature-section bg-gray scroll-animate">
+      <div class="section-title-area">
+        <h3 class="section-header">Motivation</h3>
+        <p class="section-desc">노력한 만큼 즐거움이 따라옵니다.</p>
+      </div>
+
+      <div class="card-container grid-2">
+        <a href="./store.html" class="info-card link-type delay-1">
+          <div class="card-icon">🎁</div>
+          <h4>포인트 상점</h4>
+          <p>
+            미션 성공으로 모은 포인트로<br>
+            다양한 아이템과 기프티콘을<br>
+            교환해보세요.
+          </p>
+          <span class="more-link">상점 구경하기 &gt;</span>
+        </a>
+        <a href="./ranking.html" class="info-card link-type delay-2">
+          <div class="card-icon">🏆</div>
+          <h4>실천 랭킹</h4>
+          <p>
+            나의 성장을 시각적으로 확인하고,<br>
+            친구들과 선의의 경쟁을 통해<br>
+            꾸준함을 유지합니다.
+          </p>
+          <span class="more-link">랭킹 확인하기 &gt;</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="intro-section feature-section scroll-animate">
+      <div class="section-title-area">
+        <h3 class="section-header">Connection</h3>
+        <p class="section-desc">안전한 공간에서 마음을 나눕니다.</p>
+      </div>
+
+      <div class="list-card-container">
+        <a href="./advice.html" class="list-card">
+          <div class="icon-box">💬</div>
+          <div class="text-box">
+            <h4>마음 상담소</h4>
+            <p>전문가 및 동료 상담가와 함께하는 1:1 심리 상담</p>
+          </div>
+          <div class="arrow">&gt;</div>
+        </a>
+        
+        <a href="./community_talk.html" class="list-card">
+          <div class="icon-box">🎋</div>
+          <div class="text-box">
+            <h4>기우뚱 대나무숲</h4>
+            <p>누구에게도 말 못 한 고민을 익명으로 털어놓는 공간</p>
+          </div>
+          <div class="arrow">&gt;</div>
+        </a>
+
+        <a href="./community_group.html" class="list-card">
+          <div class="icon-box">⚡</div>
+          <div class="text-box">
+            <h4>벌떡! 반상회</h4>
+            <p>관심사가 같은 친구들과 만드는 오프라인/온라인 모임</p>
+          </div>
+          <div class="arrow">&gt;</div>
+        </a>
+      </div>
+      </section>
+
+    <section class="intro-section last-cta scroll-animate">
+      <p>지금 바로, 외뚜기와 함께</p>
+      <h2>일어설 준비 되셨나요?</h2>
+      <a href="./signup.html" class="primary-btn">회원가입 하고 시작하기</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="facebook">
+          <img src="../../images/facebook.svg" alt="facebook" class="facebook-img">
+        </a>
+        <a href="#" class="blog">
+          <img src="../../images/naver_blog.svg" alt="blog" class="blog-img">
+        </a>
+        <a href="#" class="kakao">
+          <img src="../../images/kakao.svg" alt="kakao" class="kakao-img">
+        </a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/introduce.js"></script>
+</body>
+</html>

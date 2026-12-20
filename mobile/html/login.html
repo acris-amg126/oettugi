@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../images/favicon_v1.ico">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/login.css">
+  <title>부산 외뚜기 - 로그인</title>
+</head>
+<body>
+  <header>
+    <div class="main_header">
+      <div class="logo_part"> 
+        <a href="../mobile_index.html">
+          <img src="../../images/main.png" alt="logo_img" class="logo-img">
+          <h1 class="main-text">부산 <span class="main_highlighting">외뚜기</span></h1>
+        </a>
+      </div>
+      <div class="menu_part">
+        <button class="menu_hbg" onclick="toggle_menu()">☰</button>
+      </div>
+    </div>
+    <nav class="sidebar">
+      <div class="auth-area">
+        <div class="auth-actions">
+          <a href="./login.html">로그인</a>
+            <span class="divider">|</span>
+          <a href="./signup.html">회원가입</a>
+        </div>
+      </div>
+      <a href="./introduce.html">👋 소개</a>
+      <a href="./practice.html">🌱 작은 실천</a>
+      <a href="./store.html">🎁 포인트 상점</a>
+      <a href="./ranking.html">🏆 실천 랭킹</a>
+      <a href="./advice.html">💬 마음 상담소</a>
+      <div class="menu-item-group">
+        <button class="menu-link-btn" onclick="toggle_submenu('shelter-submenu', this)">
+          🏠 외뚜기 쉼터<span class="arrow-icon">▼</span>
+        </button>
+  
+        <div id="shelter-submenu" class="submenu">
+            <a href="./community_talk.html">🎋 기우뚱 대나무숲</a>
+            <a href="./community_group.html">⚡ 벌떡! 반상회</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="login-wrapper">
+        <div class="login-container">
+            <div class="login-header scroll-animate">
+                <h2>로그인</h2>
+                <p>오늘도 작은 실천을 위해 오셨군요!<br>반갑습니다, 외뚜기님.</p>
+            </div>
+
+            <form class="login-form scroll-animate" onsubmit="return false;">
+                
+                <div class="input-group">
+                    <input type="text" id="userid" required placeholder=" ">
+                    <label for="userid">아이디</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="userpw" required placeholder=" ">
+                    <label for="userpw">비밀번호</label>
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="keep-login">
+                        <span class="checkmark"></span>
+                        로그인 유지
+                    </label>
+                    <div class="find-links">
+                        <a href="#">아이디 찾기</a>
+                        <span class="divider">|</span>
+                        <a href="#">비밀번호 찾기</a>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-login">로그인</button>
+            </form>
+
+            <div class="social-login-area scroll-animate">
+                <p class="social-text">SNS 계정으로 간편하게 시작하기</p>
+                <div class="social-buttons">
+                    <a href="#" class="social-icon-link kakao">
+                        <img src="../img/kakao.png" alt="카카오 로그인">
+                    </a>
+                    <a href="#" class="social-icon-link naver">
+                        <img src="../img/naver.jpeg" alt="네이버 로그인">
+                    </a>
+                    <a href="#" class="social-icon-link google">
+                        <img src="../img/google.png" alt="구글 로그인">
+                    </a>
+                </div>
+                <div class="signup-link">
+                    아직 회원이 아니신가요? <a href="./signup.html">회원가입</a>
+                </div>
+            </div>
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="facebook">
+          <img src="../img/" alt="facebook" class="facebook-img">
+        </a>
+        <a href="#" class="blog">
+          <img src="../../images/naver_blog.svg" alt="blog" class="blog-img">
+        </a>
+        <a href="#" class="kakao">
+          <img src="../../images/kakao.svg" alt="kakao" class="kakao-img">
+        </a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

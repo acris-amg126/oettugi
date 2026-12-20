@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../images/favicon_v1.ico">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/signup.css">
+  <title>부산 외뚜기 - 회원가입</title>
+</head>
+<body>
+  <header>
+    <div class="main_header">
+      <div class="logo_part"> 
+        <a href="../mobile_index.html">
+          <img src="../../images/main.png" alt="logo_img" class="logo-img">
+          <h1 class="main-text">부산 <span class="main_highlighting">외뚜기</span></h1>
+        </a>
+      </div>
+      <div class="menu_part">
+        <button class="menu_hbg" onclick="toggle_menu()">☰</button>
+      </div>
+    </div>
+    <nav class="sidebar">
+      <div class="auth-area">
+        <div class="auth-actions">
+          <a href="./login.html">로그인</a>
+            <span class="divider">|</span>
+          <a href="./signup.html">회원가입</a>
+        </div>
+      </div>
+      <a href="./introduce.html">👋 소개</a>
+      <a href="./practice.html">🌱 작은 실천</a>
+      <a href="./store.html">🎁 포인트 상점</a>
+      <a href="./ranking.html">🏆 실천 랭킹</a>
+      <a href="./advice.html">💬 마음 상담소</a>
+      <div class="menu-item-group">
+        <button class="menu-link-btn" onclick="toggle_submenu('shelter-submenu', this)">
+          🏠 외뚜기 쉼터<span class="arrow-icon">▼</span>
+        </button>
+        <div id="shelter-submenu" class="submenu">
+          <a href="./community_talk.html">🎋 기우뚱 대나무숲</a>
+          <a href="./community_group.html">⚡ 벌떡! 반상회</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="signup-container">
+      <h2 class="signup-title scroll-animate">✨ 회원가입 ✨</h2>
+      <p class="signup-desc scroll-animate">
+        외뚜기와 함께하기 위한 첫 걸음입니다.<br>
+        정확한 정보를 입력해 주세요.
+      </p>
+
+      <form class="signup-form" action="./test.html" method="GET">
+        
+        <div class="form-group scroll-animate">
+          <label for="phone">📱 휴대전화 번호</label>
+          <div class="input-with-btn">
+            <input type="tel" id="phone" placeholder="'-' 없이 입력해주세요" required>
+            <button type="button" class="btn-outline">인증요청</button>
+          </div>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label for="auth-code">🔢 인증번호</label>
+          <div class="input-with-btn">
+            <input type="text" id="auth-code" placeholder="인증번호 6자리" disabled>
+            <button type="button" class="btn-outline" disabled>확인</button>
+          </div>
+          <p class="helper-text">인증요청 버튼을 누르면 인증번호가 발송됩니다.</p>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label for="userid">👤 아이디</label>
+          <input type="text" id="userid" placeholder="아이디를 입력해주세요" required>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label for="userpw">🔒 비밀번호</label>
+          <input type="password" id="userpw" placeholder="비밀번호 (영문, 숫자, 특수문자 조합 8자 이상)" required>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label for="userpw-confirm">✅ 비밀번호 확인</label>
+          <input type="password" id="userpw-confirm" placeholder="비밀번호를 한번 더 입력해주세요" required>
+          <p class="error-msg" id="pw-error-msg"></p>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label for="nickname">🏷️ 닉네임</label>
+          <input type="text" id="nickname" placeholder="활동할 닉네임을 정해주세요" required>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label for="email">📧 이메일</label>
+          <input type="email" id="email" placeholder="example@oettugi.com" required>
+        </div>
+
+        <div class="form-group scroll-animate">
+          <label>👫 성별</label>
+          <div class="gender-selector">
+            <input type="radio" name="gender" id="male" value="M" checked>
+            <label for="male" class="gender-btn">남성</label>
+            
+            <input type="radio" name="gender" id="female" value="F">
+            <label for="female" class="gender-btn">여성</label>
+          </div>
+        </div>
+
+        <div class="form-submit scroll-animate">
+          <button type="submit" class="btn-submit">🚀 진단 평가 하러가기</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="facebook">
+          <img src="../../images/facebook.svg" alt="facebook" class="facebook-img">
+        </a>
+        <a href="#" class="blog">
+          <img src="../../images/naver_blog.svg" alt="blog" class="blog-img">
+        </a>
+        <a href="#" class="kakao">
+          <img src="../../images/kakao.svg" alt="kakao" class="kakao-img">
+        </a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/signup.js"></script>
+</body>
+</html>

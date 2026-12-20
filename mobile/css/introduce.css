@@ -1,0 +1,246 @@
+/* introduce.css */
+
+/* 공통 애니메이션 정의 */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.scroll-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 섹션 공통 */
+.intro-section {
+    padding: 60px 24px;
+    background-color: var(--white);
+    text-align: center;
+}
+
+.bg-gray {
+    background-color: #F8F9FA;
+}
+
+/* 1. Hero Section */
+.hero-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #FFF3E0;
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.main-title {
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1.35;
+    color: #111;
+    margin-bottom: 20px;
+    word-break: keep-all;
+}
+
+.description {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
+    word-break: keep-all;
+}
+
+/* 섹션 헤더 */
+.section-title-area {
+    margin-bottom: 40px;
+}
+
+.section-header {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    font-weight: 900;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-desc {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+}
+
+/* 카드 스타일 (상단 네모 카드) */
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-card {
+    display: block; /* a태그를 박스처럼 쓰기 위함 */
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    text-align: left;
+    transition: transform 0.3s, border-color 0.3s;
+    border: 1px solid rgba(0,0,0,0.02);
+    text-decoration: none; /* 밑줄 제거 */
+    color: inherit; /* 글자색 상속 */
+}
+
+/* 링크형 카드 호버 효과 */
+.info-card.link-type:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.info-card h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.info-card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.more-link {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* 그리드 레이아웃 */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* 리스트형 카드 컨테이너 (Connection 섹션) */
+.list-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* 리스트 카드 스타일 */
+.list-card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px; /* 둥근 모서리 유지 */
+    border: 1px solid #eee;
+    text-align: left;
+    text-decoration: none; /* 링크 밑줄 제거 */
+    color: inherit;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+    cursor: pointer;
+}
+
+/* 마우스 올렸을 때 효과 */
+.list-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.list-card .icon-box {
+    font-size: 1.8rem;
+    margin-right: 15px;
+    width: 50px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* 텍스트 영역이 남은 공간을 다 차지하도록 */
+.list-card .text-box {
+    flex: 1;
+}
+
+.list-card .text-box h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.list-card .text-box p {
+    font-size: 0.85rem;
+    color: #888;
+    margin: 0; /* 불필요한 여백 제거 */
+    word-break: keep-all;
+}
+
+/* 오른쪽 화살표 아이콘 */
+.list-card .arrow {
+    margin-left: 10px;
+    color: #ccc;
+    font-weight: 900;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+
+.list-card:hover .arrow {
+    color: var(--primary-color);
+}
+
+/* 버튼 스타일 (CTA) */
+.last-cta {
+    padding: 80px 20px;
+}
+
+.last-cta p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.last-cta h2 {
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.primary-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 16px 40px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    box-shadow: 0 10px 20px rgba(255, 140, 0, 0.25);
+    transition: transform 0.2s;
+    text-decoration: none;
+}
+
+.primary-btn:hover {
+    transform: scale(1.03);
+    background-color: #e67e00;
+}
+
+/* 딜레이 */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }

@@ -1,0 +1,193 @@
+/* index.css */
+
+/* --- 스크롤 애니메이션 클래스 --- */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px); /* 아래에서 시작 */
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1); /* 부드러운 움직임 */
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0); /* 원래 위치로 */
+}
+
+/* --- 메인 레이아웃 조정 --- */
+main {
+    background-color: #FAFAFA;
+    padding-bottom: 60px;
+}
+
+/* --- 상단 배너 (Hero Section) --- */
+.hero-section {
+    padding: 40px 10px 60px 10px;
+    text-align: left;
+    background: linear-gradient(180deg, #FFF5E6 0%, #FAFAFA 100%); /* 은은한 주황 그라데이션 */
+    border-radius: 0 0 30px 30px; /* 아래쪽만 둥글게 */
+    margin: -20px -20px 40px -20px; /* 메인 패딩 무시하고 꽉 차게 */
+}
+
+.hero-content {
+    padding: 0 20px;
+}
+
+/* 작은 뱃지 스타일 */
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #ffe0b2;
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.hero-text h2 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.hero-text .highlight {
+    color: var(--primary-color);
+    position: relative;
+    z-index: 1;
+}
+
+/* 형광펜 밑줄 효과 */
+.hero-text .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background-color: rgba(255, 140, 0, 0.2);
+    z-index: -1;
+}
+
+.quote-box {
+    margin: 20px 0;
+    padding-left: 15px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.quote {
+    font-size: 1rem;
+    color: #555;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.description {
+    font-size: 0.95rem;
+    color: #888;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* 버튼 스타일 */
+.cta-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+    transition: transform 0.2s;
+}
+
+.cta-button:active {
+    transform: scale(0.95);
+}
+
+.hero-image {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 80%;
+    height: auto;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+/* --- 기능 소개 섹션 (Features) --- */
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.section-title p {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.features-container {
+    display: grid;
+    /* 모바일에서 2열 배치 */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px;
+    padding: 0 5px;
+}
+
+.feature-card {
+    background-color: #fff;
+    padding: 20px 15px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid transparent;
+}
+
+/* 마우스 올렸을 때 살짝 떠오름 */
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 140, 0, 0.15);
+    border-color: rgba(255, 140, 0, 0.2);
+}
+
+.card-icon-bg {
+    width: 50px;
+    height: 50px;
+    background-color: #FFF5E6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.card-text h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.card-text p {
+    font-size: 0.8rem;
+    color: #888;
+    line-height: 1.4;
+    word-break: keep-all; /* 단어 중간 끊김 방지 */
+}
+
+/* 아주 작은 폰에서는 1열로 변경 */
+@media (max-width: 360px) {
+    .features-container {
+        grid-template-columns: 1fr; 
+    }
+}

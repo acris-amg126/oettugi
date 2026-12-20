@@ -1,0 +1,513 @@
+/* ranking.css */
+
+/* 1. 기본 타이포그래피 및 레이아웃 */
+.page-container {
+    padding: 25px 20px;
+    max-width: 100%;
+    background-color: #FAFAFA; /* 전체 배경 살짝 회색 */
+}
+
+.header-section {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #111;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+}
+
+.page-desc {
+    font-size: 0.95rem;
+    color: #888;
+    margin: 0;
+}
+
+/* 2. 탭 메뉴 (모던 스타일) */
+.ranking-tab-menu {
+    display: flex;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 5px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 12px 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #999;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+    background-color: #FFF3E0; /* 연한 주황 배경 */
+    color: #FF8C00; /* 메인 주황색 */
+}
+
+.tab-content {
+    display: none;
+}
+.tab-content.active {
+    display: block;
+    animation: slideUp 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 3. [TAB 1] 나의 성장 기록 */
+.tab-intro h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+.tab-intro p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+.tab-intro .highlight {
+    color: #d9534f;
+    font-weight: 800;
+}
+
+/* 요약 카드 */
+.summary-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.summary-card .label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.summary-card .score {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #333;
+}
+
+.summary-card.highlight .score {
+    color: #FF8C00;
+}
+
+.vs-badge {
+    font-size: 0.9rem;
+    font-weight: 900;
+    color: #ddd;
+    margin: 0 15px;
+    font-style: italic;
+}
+
+.growth-badge {
+    margin-top: 5px;
+    background-color: #FFEBEE;
+    color: #d9534f;
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+/* 섹션 공통 */
+section {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 25px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #333;
+}
+
+.more-link {
+    font-size: 0.85rem;
+    color: #999;
+    font-weight: 500;
+}
+
+/* 그래프 스타일 */
+.chart-box {
+    height: 180px;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.bar-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    align-items: flex-end;
+    padding: 0 10px;
+}
+
+.bar {
+    width: 12%;
+    background-color: #ECEFF1;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    transition: height 1s cubic-bezier(0.25, 1, 0.5, 1); /* 부드러운 감속 */
+}
+
+.bar.active {
+    background: linear-gradient(180deg, #FFB74D 0%, #FF8C00 100%);
+    box-shadow: 0 4px 10px rgba(255, 140, 0, 0.3);
+}
+
+.bar span {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 0.75rem;
+    color: #888;
+    font-weight: 500;
+}
+
+.chart-msg {
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 35px;
+    font-weight: 500;
+}
+
+/* 배지 컬렉션 스타일 */
+.badge-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 한 줄에 5개 */
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.badge-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 50px;
+}
+
+.badge-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #FFF8E1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+    border: 2px solid #fff;
+}
+
+.badge-item span {
+    font-size: 0.75rem;
+    color: #555;
+    font-weight: 600;
+}
+
+.badge-item.locked .badge-icon {
+    background-color: #f5f5f5;
+    color: #ccc;
+    font-size: 1rem;
+}
+
+.badge-item.locked span {
+    color: #ccc;
+}
+
+/* 4. [TAB 2] 전체 랭킹 스타일 */
+.tab-intro-text {
+    text-align: center;
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* TOP 3 카드 */
+.top-rank-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.rank-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rank-card.rank-1 {
+    border: 2px solid #FF8C00;
+    background: #fffdf5;
+    padding-top: 30px;
+}
+
+.crown-icon {
+    position: absolute;
+    top: -15px;
+    font-size: 2rem;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,0.1));
+}
+
+.rank-badge {
+    position: absolute;
+    top: 10px; left: 10px;
+    background: #333;
+    color: #fff;
+    font-size: 0.7rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.rank-1 .rank-badge { background: #FF8C00; }
+.rank-2 .rank-badge { background: #A0A0A0; } 
+.rank-3 .rank-badge { background: #CD7F32; } 
+
+.rank-profile-img {
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    border: 3px solid #eee;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.rank-1 .rank-profile-img { width: 80px; height: 80px; border-color: #FF8C00; }
+
+.rank-username {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+    color: #333;
+}
+
+.rank-tier {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.rank-points {
+    font-weight: 800;
+    color: #d9534f;
+    font-size: 0.95rem;
+}
+
+.rank-sub-group {
+    display: flex;
+    gap: 10px;
+}
+.rank-sub-group .rank-card { flex: 1; }
+
+/* 필터 스타일 */
+.filter-controls {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filter-select, .search-bar {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    background-color: #fff;
+    color: #333;
+}
+.search-bar::placeholder { color: #aaa; }
+
+/* --- [업그레이드된 랭킹 리스트 스타일] --- */
+
+/* 1. 테이블 스타일 수정: table-layout: fixed 추가 */
+.ranking-table-new {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    
+    /* [핵심 수정] 이 속성이 있어야 칸 너비가 고정되고 말줄임표(...)가 작동합니다 */
+    table-layout: fixed; 
+}
+
+.ranking-table-new tr {
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    border-radius: 16px; 
+    transition: transform 0.2s;
+}
+
+.ranking-table-new tr:active {
+    transform: scale(0.98);
+}
+
+/* 1열: 순위 (15%) */
+.ranking-table-new td.col-rank {
+    width: 15%;
+    text-align: center;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+    padding: 15px 5px;
+}
+
+.rank-num {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #999;
+    font-style: italic;
+}
+.rank-num.top {
+    color: #333;
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+
+/* 2열: 유저 정보 통합 (60%) */
+.ranking-table-new td.col-info {
+    width: 60%; 
+    padding: 10px 5px;
+    vertical-align: middle;
+}
+
+.user-info-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rank-list-profile {
+    width: 42px; 
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+/* 2. 텍스트 그룹 수정: min-width: 0 추가 */
+.user-text-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    
+    /* [핵심 수정] flex 박스 안에서 말줄임표가 먹히게 하려면 이게 필수입니다 */
+    min-width: 0; 
+}
+
+.rank-list-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    max-width: 100%;
+}
+
+/* 닉네임 아래로 이동한 티어 뱃지 (미니멀 스타일) */
+.rank-list-tier {
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 4px;
+    max-width: fit-content;
+}
+
+/* 티어별 색상 */
+.tier-stood_up { background-color: #E1F5FE; color: #0277BD; }
+.tier-reconnect { background-color: #FFFDE7; color: #F9A825; }
+.tier-walk { background-color: #E8F5E9; color: #2E7D32; }
+.tier-step { background-color: #F5F5F5; color: #616161; }
+.tier-door { background-color: #FFEBEE; color: #C62828; }
+.tier-room { background-color: #ECEFF1; color: #546E7A; }
+
+/* 3열: 포인트 (25%) */
+.ranking-table-new td.col-point {
+    width: 25%;
+    text-align: right;
+    padding-right: 20px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #FF8C00; 
+    white-space: nowrap;
+}
+
+/* 숨김 클래스 */
+tr.hidden { display: none; }
+
+/* 애니메이션 클래스 */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-out;
+}
+.scroll-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}

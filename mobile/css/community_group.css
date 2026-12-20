@@ -1,0 +1,202 @@
+/* community_group.css */
+
+/* 전체 배경 및 폰트 설정은 common.css 상속 */
+
+/* [메인 컨테이너 여백] */
+main {
+    padding: 20px 20px 80px 20px; /* 하단은 플로팅 버튼 고려하여 여백 줌 */
+    max-width: 600px; /* 모바일 가독성을 위해 최대 너비 제한 및 중앙 정렬 */
+    margin: 0 auto;
+}
+
+/* [애니메이션 기본 설정] */
+/* 스크롤 시 등장할 요소들은 처음에 투명하고 아래로 살짝 내려가 있음 */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* 자바스크립트로 active 클래스가 붙으면 등장 */
+.scroll-animate.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* [1. 인트로 섹션] */
+.intro-section {
+    margin: 30px 0 50px 0;
+}
+
+.intro-title {
+    font-family: 'GmarketSans', sans-serif;
+    font-weight: 900; /* Bold */
+    font-size: 1.8rem;
+    line-height: 1.3;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.highlight {
+    color: var(--primary-color);
+    position: relative;
+    z-index: 1;
+}
+
+/* 형광펜 효과 (선택 사항) */
+.highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background-color: rgba(255, 140, 0, 0.2);
+    z-index: -1;
+}
+
+.intro-desc {
+    font-size: 1rem;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* [2. 리스트 섹션 헤더] */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.section-header h3 {
+    font-weight: 900;
+    font-size: 1.4rem;
+}
+
+.more-link {
+    font-size: 0.9rem;
+    color: var(--gray);
+}
+
+/* [3. 카드 스타일] */
+.group-card {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* 부드러운 그림자 */
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+/* 공식 카드 강조 (선택 사항: 약간의 테두리 색상) */
+.group-card.official-card {
+    border: 1px solid rgba(106, 27, 154, 0.1); /* 보라색 미세 테두리 */
+    background-color: #faf8ff; /* 아주 연한 보라색 배경 */
+}
+
+/* 터치했을 때 살짝 눌리는 느낌 */
+.group-card:active {
+    transform: scale(0.98);
+}
+
+/* 모집 상태 뱃지 공통 스타일 */
+.card-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+/* [상태별 색상] */
+/* 1) 모집중: 연한 주황 */
+.card-status.recruiting {
+    background-color: #FFF3E0; 
+    color: var(--primary-color);
+}
+
+/* 2) 마감: 회색 */
+.card-status.closed {
+    background-color: #EEEEEE;
+    color: #999;
+}
+
+/* 3) 후기: 민트/청록색 */
+.card-status.review {
+    background-color: #E0F2F1;
+    color: #00796B;
+}
+
+/* 4) 공식: 보라색 (관리자 전용) */
+.card-status.official {
+    background-color: #F3E5F5; /* 연한 보라 */
+    color: #7B1FA2; /* 진한 보라 */
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    word-break: keep-all; /* 단어 단위 줄바꿈 */
+}
+
+.card-desc {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* 두 줄까지만 표시 */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* 카드 하단 정보 (장소, 인원, 날짜) */
+.card-info {
+    display: flex;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: #888;
+    border-top: 1px solid #e0e0e0;
+    padding-top: 15px;
+}
+
+/* [4. 플로팅 버튼 (글쓰기)] */
+/* Flexbox를 이용한 중앙 정렬 */
+.fab-container {
+    position: fixed;
+    bottom: 30px;
+    left: 0; 
+    width: 100%; /* 너비를 꽉 채우고 */
+    display: flex;
+    justify-content: center; /* 내부 버튼을 가운데 정렬 */
+    z-index: 900;
+    pointer-events: none; /* 빈 공간 클릭 시 뒤에 있는 내용 눌리게 하기 */
+}
+
+.write-btn {
+    pointer-events: auto; /* 버튼은 클릭 가능하게 복구 */
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 1rem;
+    font-weight: 900;
+    box-shadow: 0 4px 15px rgba(255, 140, 0, 0.4);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s;
+}
+
+.write-btn:active {
+    transform: scale(0.95);
+    background-color: #e07b00;
+}

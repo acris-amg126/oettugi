@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포인트 상점 - 부산 외뚜기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div>
+                <a href="index.html" class="logo-text-link">
+                    <img src="./images/main.png" alt="logo" class="logo-img">
+                    <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="./introduce.html" class="menu1">소개</a></li>
+                    <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+                    <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+                    <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+                    <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+                    <li class="dropdown-menu-item">
+                        <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+                        <div class="dropdown-content">
+                            <a href="community_talk.html">기우뚱 대나무숲</a>
+                            <a href="community_group.html">벌떡! 반상회</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="user-links">
+                <a href="#">로그인</a>
+                <a href="signup.html">회원가입</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-container">
+
+            <section class="point-dashboard-container">
+                <div class="dashboard-inner">
+                    <div class="point-info-box">
+                        <div class="icon-bg">
+                            🌱
+                        </div>
+                        <div class="text-group">
+                            <span class="label">나의 보유 포인트</span>
+                            <div class="number-wrap">
+                                <span class="number">1,250</span>
+                                <span class="unit">P</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="level-info-box">
+                        <div class="level-header">
+                            <span class="current-level">현재 여정 : <strong>한 걸음 외뚜기</strong></span>
+                            <span class="next-goal">다음 여정까지 750P 남음</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 62.5%;"></div>
+                        </div>
+                        <p class="motivation-text">조금만 더 힘내세요! 산책하는 외뚜기가 될 수 있어요.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="category-filter">
+                <button class="filter-btn active" onclick="filterSelection('all')">전체</button>
+                <button class="filter-btn" onclick="filterSelection('convenience')">편의점</button>
+                <button class="filter-btn" onclick="filterSelection('cafe')">카페</button>
+                <button class="filter-btn" onclick="filterSelection('culture')">문화생활</button>
+            </div>
+
+            <div class="store-grid">
+
+                <div class="store-item" data-category="convenience">
+                    <div class="image-wrapper">
+                        <img src="images/GS.jpg" alt="GS25 상품권">
+                    </div>
+                    <div class="item-info">
+                        <span class="brand">[GS25]</span>
+                        <h3>모바일 상품권 3천원</h3>
+                        <p class="price">3,000 P</p>
+                        <button class="buy-btn" disabled>포인트 부족</button>
+                    </div>
+                </div>
+
+                <div class="store-item" data-category="convenience">
+                    <div class="image-wrapper">
+                        <img src="images/Vita.jpeg" alt="비타500">
+                    </div>
+                    <div class="item-info">
+                        <span class="brand">[CU]</span>
+                        <h3>비타500</h3>
+                        <p class="price">1,200 P</p>
+                        <button class="buy-btn active">구매하기</button>
+                    </div>
+                </div>
+
+                <div class="store-item" data-category="cafe">
+                    <div class="image-wrapper">
+                        <img src="images/Starbucks.jpg" alt="스타벅스 아메리카노">
+                    </div>
+                    <div class="item-info">
+                        <span class="brand">[스타벅스]</span>
+                        <h3>아이스 아메리카노 T</h3>
+                        <p class="price">4,500 P</p>
+                        <button class="buy-btn" disabled>포인트 부족</button>
+                    </div>
+                </div>
+
+                <div class="store-item" data-category="cafe">
+                    <div class="image-wrapper">
+                        <img src="images/Mega.webp" alt="메가커피 아이스티">
+                    </div>
+                    <div class="item-info">
+                        <span class="brand">[메가커피]</span>
+                        <h3>복숭아 아이스티</h3>
+                        <p class="price">3,000 P</p>
+                        <button class="buy-btn" disabled>포인트 부족</button>
+                    </div>
+                </div>
+
+                <div class="store-item" data-category="culture">
+                    <div class="image-wrapper">
+                        <img src="images/CGV.png" alt="CGV 영화관람권">
+                    </div>
+                    <div class="item-info">
+                        <span class="brand">[CGV]</span>
+                        <h3>영화 관람권 (주중)</h3>
+                        <p class="price">12,000 P</p>
+                        <button class="buy-btn" disabled>포인트 부족</button>
+                    </div>
+                </div>
+
+                <div class="store-item" data-category="culture">
+                    <div class="image-wrapper">
+                        <img src="images/Kyobo.png" alt="교보문고 상품권">
+                    </div>
+                    <div class="item-info">
+                        <span class="brand">[교보문고]</span>
+                        <h3>도서 교환권 1만원권</h3>
+                        <p class="price">10,000 P</p>
+                        <button class="buy-btn" disabled>포인트 부족</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+        </div>
+    </footer>
+
+    <script>
+        function filterSelection(category) {
+            const items = document.querySelectorAll('.store-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // 버튼 활성화 스타일 처리
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if (event.target === btn) btn.classList.add('active');
+            });
+
+            // 아이템 보여주기/숨기기
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.style.display = 'block';
+                } else {
+                    if (item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>

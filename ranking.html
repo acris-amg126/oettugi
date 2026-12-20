@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>실천 랭킹 - 부산외뚜기</title>
+  <link rel="icon" href="images/favicon_v1.ico" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="header-container">
+      <div>
+        <a href="index.html" class="logo-text-link">
+          <img src="./images/main.png" alt="logo" class="logo-img">
+          <h2 class="main-text"><span class="front-text">부산</span><span class="back-text"> 외뚜기</span></h2>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./introduce.html" class="menu1">소개</a></li>
+          <li><a href="./practice.html" class="menu2">작은 실천</a></li>
+          <li><a href="./store.html" class="menu3">포인트 상점</a></li>
+          <li><a href="./ranking.html" class="menu4">실천 랭킹</a></li>
+          <li><a href="./advice.html" class="menu5">마음 상담소</a></li>
+          <li class="dropdown-menu-item">
+            <a href="#" class="menu6">외뚜기 쉼터 ▾</a>
+            <div class="dropdown-content">
+              <a href="community_talk.html">기우뚱 대나무숲</a>
+              <a href="community_group.html">벌떡! 반상회</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="user-links">
+        <a href="#">로그인</a>
+        <a href="signup.html">회원가입</a>
+      </div>
+    </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-container">
+      <h1 class="page-title">외뚜기의 여정</h1>
+
+      <div class="ranking-tab-menu">
+        <button class="tab-btn active" onclick="switchTab('history')">📈 나의 성장 기록</button>
+        <button class="tab-btn" onclick="switchTab('total')">🏆 전체 랭킹</button>
+      </div>
+
+      <div id="tab-history" class="tab-content">
+        <p class="page-subtitle">
+          어제의 나보다 오늘 더 성장한 당신을 응원합니다.
+        </p>
+
+        <div class="stat-card full-width point-card-bg">
+
+          <div class="point-vs-container">
+            <div class="vs-section">
+              <span class="vs-label">지난주 포인트</span>
+              <span class="vs-score last-week">150 P</span>
+            </div>
+
+            <div class="vs-divider">VS</div>
+
+            <div class="vs-section">
+              <span class="vs-label">이번주 포인트</span>
+              <span class="vs-score highlight">210 P</span>
+              <div class="vs-badge">
+                ▲ 60 P
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-message-area">
+            지난주보다 <span class="highlight-text">60 P</span> 더 성장했네요! 👏
+          </div>
+
+        </div>
+
+        <div class="stat-card full-width streak-card-bg">
+          <div class="stat-flex-row">
+            <div class="stat-text-group">
+              <span class="stat-label">연속 실천일</span>
+              <h3 class="stat-main-value">2 <span class="unit">일째</span></h3>
+              <p class="stat-sub-text">하루만 더 하면 <strong class="highlight-orange">'작심삼일 탈출'</strong> 배지 획득!</p>
+            </div>
+            <div class="streak-visual">
+              <span class="big-emoji">🔥</span>
+              <div class="streak-dots-v2">
+                <span class="dot filled"></span>
+                <span class="dot filled"></span>
+                <span class="dot empty"></span>
+                <span class="dot empty"></span>
+                <span class="dot empty"></span>
+                <span class="dot empty"></span>
+                <span class="dot empty"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-section-refined">
+          <h3 class="section-header">📊 주간 성장 그래프</h3>
+          <div class="chart-box">
+            <div class="bar-container">
+              <div class="bar" style="height: 40%;">
+                <span class="bar-tooltip">120 P</span>
+                <span class="bar-label">3주 전</span>
+              </div>
+              <div class="bar" style="height: 60%;">
+                <span class="bar-tooltip">180 P</span>
+                <span class="bar-label">2주 전</span>
+              </div>
+              <div class="bar" style="height: 50%;">
+                <span class="bar-tooltip">150 P</span>
+                <span class="bar-label">지난주</span>
+              </div>
+              <div class="bar active" style="height: 80%;">
+                <span class="bar-tooltip">210 P</span>
+                <span class="bar-label">이번주</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="badge-collection-section">
+          <h3 class="section-header">
+            🎖️ 나의 배지 컬렉션
+            <span class="badge-count">3 / 7</span>
+          </h3>
+
+          <div class="badge-grid">
+            <div class="badge-item obtained">
+              <div class="badge-emoji-box">🌱</div>
+              <div class="badge-info">
+                <h4>새싹 외뚜기</h4>
+                <p>첫 회원가입 달성</p>
+              </div>
+              <div class="badge-date">2025.12.02</div>
+            </div>
+
+            <div class="badge-item obtained">
+              <div class="badge-emoji-box">👟</div>
+              <div class="badge-info">
+                <h4>첫 걸음</h4>
+                <p>미션 1회 완료</p>
+              </div>
+              <div class="badge-date">2025.12.03</div>
+            </div>
+
+            <div class="badge-item obtained">
+              <div class="badge-emoji-box">🎋</div>
+              <div class="badge-info">
+                <h4>소통왕</h4>
+                <p>대나무숲 글 1회 작성</p>
+              </div>
+              <div class="badge-date">2025.12.03</div>
+            </div>
+
+            <div class="badge-item locked">
+              <div class="badge-emoji-box">🔥</div>
+              <div class="badge-info">
+                <h4>작심삼일 탈출</h4>
+                <p>3일 연속 출석</p>
+              </div>
+              <div class="lock-overlay">🔒</div>
+            </div>
+
+            <div class="badge-item locked">
+              <div class="badge-emoji-box">☀️</div>
+              <div class="badge-info">
+                <h4>얼리버드</h4>
+                <p>아침 미션 5회 완료</p>
+              </div>
+              <div class="lock-overlay">🔒</div>
+            </div>
+
+            <div class="badge-item locked">
+              <div class="badge-emoji-box">📚</div>
+              <div class="badge-info">
+                <h4>독서광</h4>
+                <p>상점에서 도서 구매</p>
+              </div>
+              <div class="lock-overlay">🔒</div>
+            </div>
+
+            <div class="badge-item locked">
+              <div class="badge-emoji-box">☕</div>
+              <div class="badge-info">
+                <h4>카페인 중독</h4>
+                <p>커피 상품권 3회 교환</p>
+              </div>
+              <div class="lock-overlay">🔒</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-total" class="tab-content" style="display: none;">
+        <p class="page-subtitle">
+          '작은 실천'으로 포인트를 모아, 자신만의 여정을 나아가보세요!
+        </p>
+
+        <section class="top-rank-showcase">
+          <div class="rank-card rank-1">
+            <div class="rank-badge">1위</div>
+            <img src="images/Re_StandUp.png" alt="1위 아이콘" class="rank-profile-img">
+            <h3 class="rank-username">불사조외뚜기</h3>
+            <div class="rank-stats">
+              <span class="rank-points">8,500 P</span>
+              <span class="rank-tier-name">다시 일어선</span>
+            </div>
+          </div>
+          <div class="rank-card rank-2">
+            <div class="rank-badge">2위</div>
+            <img src="images/Meet_again.png" alt="2위 아이콘" class="rank-profile-img">
+            <h3 class="rank-username">다시일어서는중</h3>
+            <div class="rank-stats">
+              <span class="rank-points">3,850 P</span>
+              <span class="rank-tier-name">다시 만난</span>
+            </div>
+          </div>
+          <div class="rank-card rank-3">
+            <div class="rank-badge">3위</div>
+            <img src="images/Walking.png" alt="3위 아이콘" class="rank-profile-img">
+            <h3 class="rank-username">따뜻한햇살</h3>
+            <div class="rank-stats">
+              <span class="rank-points">2,920 P</span>
+              <span class="rank-tier-name">산책하는</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="filter-controls">
+          <select id="tier-filter" class="filter-select">
+            <option value="all">전체 여정 보기</option>
+            <option value="stood_up">다시 일어선 외뚜기</option>
+            <option value="reconnect">다시 만난 외뚜기</option>
+            <option value="walk">산책하는 외뚜기</option>
+            <option value="step">한 걸음 외뚜기</option>
+            <option value="door">문 앞의 외뚜기</option>
+            <option value="room">방 안의 외뚜기</option>
+          </select>
+          <input type="text" class="search-bar" placeholder="유저 닉네임을 검색해 보세요">
+        </div>
+
+        <table class="ranking-table-new">
+          <thead>
+            <tr>
+              <th>순위</th>
+              <th>유저 정보</th>
+              <th>여정 단계</th>
+              <th>누적 포인트</th>
+            </tr>
+          </thead>
+          <tbody id="ranking-tbody">
+            <tr data-tier="stood_up">
+              <td>1</td>
+              <td>
+                <img src="images/Re_StandUp.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">불사조외뚜기</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-stood_up">
+                  <img src="images/Re_StandUp.png" alt="아이콘" class="tier-icon">
+                  다시 일어선
+                </div>
+              </td>
+              <td>8,500 P</td>
+            </tr>
+            <tr data-tier="reconnect">
+              <td>2</td>
+              <td>
+                <img src="images/Meet_again.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">다시일어서는중</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-reconnect">
+                  <img src="images/Meet_again.png" alt="아이콘" class="tier-icon">
+                  다시 만난
+                </div>
+              </td>
+              <td>3,850 P</td>
+            </tr>
+            <tr data-tier="walk">
+              <td>3</td>
+              <td>
+                <img src="images/Walking.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">따뜻한햇살</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-walk">
+                  <img src="images/Walking.png" alt="아이콘" class="tier-icon">
+                  산책하는
+                </div>
+              </td>
+              <td>2,920 P</td>
+            </tr>
+            <tr data-tier="walk">
+              <td>4</td>
+              <td>
+                <img src="images/Walking.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">오늘도한걸음</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-walk">
+                  <img src="images/Walking.png" alt="아이콘" class="tier-icon">
+                  산책하는
+                </div>
+              </td>
+              <td>2,510 P</td>
+            </tr>
+            <tr data-tier="step">
+              <td>5</td>
+              <td>
+                <img src="images/One_Step.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">부산갈매기</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-step">
+                  <img src="images/One_Step.png" alt="아이콘" class="tier-icon">
+                  한 걸음
+                </div>
+              </td>
+              <td>1,720 P</td>
+            </tr>
+            <tr data-tier="step">
+              <td>6</td>
+              <td>
+                <img src="images/One_Step.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">천천히걷기</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-step">
+                  <img src="images/One_Step.png" alt="아이콘" class="tier-icon">
+                  한 걸음
+                </div>
+              </td>
+              <td>1,450 P</td>
+            </tr>
+            <tr data-tier="door">
+              <td>7</td>
+              <td>
+                <img src="images/Door_front.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">책읽는고양이</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-door">
+                  <img src="images/Door_front.png" alt="아이콘" class="tier-icon">
+                  문 앞의
+                </div>
+              </td>
+              <td>880 P</td>
+            </tr>
+            <tr data-tier="room">
+              <td>8</td>
+              <td>
+                <img src="images/Room_in.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">안녕바다</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-room">
+                  <img src="images/Room_in.png" alt="아이콘" class="tier-icon">
+                  방 안의
+                </div>
+              </td>
+              <td>410 P</td>
+            </tr>
+            <tr data-tier="room">
+              <td>9</td>
+              <td>
+                <img src="images/Room_in.png" alt="프로필" class="rank-list-profile">
+                <span class="rank-list-name">시작이반</span>
+              </td>
+              <td>
+                <div class="tier-badge tier-room">
+                  <img src="images/Room_in.png" alt="아이콘" class="tier-icon">
+                  방 안의
+                </div>
+              </td>
+              <td>250 P</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="social-icon facebook">F</a>
+        <a href="#" class="social-icon blog">Blog</a>
+        <a href="#" class="social-icon channel">Ch</a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+
+</html>

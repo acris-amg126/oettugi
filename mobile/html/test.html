@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../images/favicon_v1.ico">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/test.css">
+  <title>부산 외뚜기 - 고립·은둔 척도 진단</title>
+</head>
+<body>
+  <header>
+    <div class="main_header">
+      <div class="logo_part"> 
+        <a href="../mobile_index.html">
+          <img src="../../images/main.png" alt="logo_img" class="logo-img">
+          <h1 class="main-text">부산 <span class="main_highlighting">외뚜기</span></h1>
+        </a>
+      </div>
+      <div class="menu_part">
+        <button class="menu_hbg" onclick="toggle_menu()">☰</button>
+      </div>
+    </div>
+    <nav class="sidebar">
+      <div class="auth-area">
+        <div class="auth-actions">
+          <a href="./login.html">로그인</a>
+            <span class="divider">|</span>
+          <a href="./signup.html">회원가입</a>
+        </div>
+      </div>
+      <a href="./introduce.html">👋 소개</a>
+      <a href="./practice.html">🌱 작은 실천</a>
+      <a href="./store.html">🎁 포인트 상점</a>
+      <a href="./ranking.html">🏆 실천 랭킹</a>
+      <a href="./advice.html">💬 마음 상담소</a>
+      <div class="menu-item-group">
+        <button class="menu-link-btn" onclick="toggle_submenu('shelter-submenu', this)">
+          🏠 외뚜기 쉼터<span class="arrow-icon">▼</span>
+        </button>
+  
+        <div id="shelter-submenu" class="submenu">
+            <a href="./community_talk.html">🎋 기우뚱 대나무숲</a>
+            <a href="./community_group.html">⚡ 벌떡! 반상회</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-section scroll-reveal">
+      <div class="intro-badge">Self Diagnosis</div>
+      <h2 class="intro-title">
+        나의 고립·은둔 지수<br>
+        <span class="highlight">체크하기</span>
+      </h2>
+      <p class="intro-desc">
+        최근 3개월 동안의 나의 모습은 어땠나요?<br>
+        가장 솔직한 답변이 변화의 시작입니다.
+      </p>
+    </section>
+
+    <section class="diagnosis-container">
+      <form id="diagnosisForm">
+        
+        <div class="q-list">
+            
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">01</span>
+                    <h3 class="q-title">🏫 학교나 직장(알바)에 가지 않는다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q1" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q1" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q1" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q1" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q1" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">02</span>
+                    <h3 class="q-title">😶 사람들과 거의 교류하지 않는다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q2" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q2" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q2" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q2" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q2" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">03</span>
+                    <h3 class="q-title">🎮 친구보다 혼자서 인터넷이나 게임에 몰두한다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q3" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q3" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q3" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q3" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q3" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">04</span>
+                    <h3 class="q-title">🚪 자기 방에서 나오지 않는다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q4" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q4" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q4" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q4" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q4" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">05</span>
+                    <h3 class="q-title">🌙 가족이 없을 때(혹은 잘 때)만 움직인다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q5" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q5" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q5" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q5" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q5" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">06</span>
+                    <h3 class="q-title">👀 남들이 자신을 나쁘게 평가할까봐 걱정한다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q6" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q6" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q6" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q6" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q6" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">07</span>
+                    <h3 class="q-title">🏠 하루 종일 거의 집에서 보낸다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q7" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q7" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q7" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q7" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q7" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">08</span>
+                    <h3 class="q-title">📴 누군가와 연락하는 일이 별로 없다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q8" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q8" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q8" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q8" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q8" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">09</span>
+                    <h3 class="q-title">🤷 친구가 거의 없다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q9" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q9" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q9" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q9" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q9" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">10</span>
+                    <h3 class="q-title">🚶 가능한 사람들과 멀리 떨어져 있고 싶다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q10" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q10" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q10" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q10" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q10" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">11</span>
+                    <h3 class="q-title">🧹 방을 정리하지 않아 지저분하다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q11" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q11" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q11" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q11" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q11" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">12</span>
+                    <h3 class="q-title">⏰ 일상생활이 불규칙하다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q12" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q12" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q12" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q12" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q12" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+            <div class="q-card scroll-reveal">
+                <div class="q-header">
+                    <span class="q-number">13</span>
+                    <h3 class="q-title">🦉 밤과 낮이 바뀐 생활을 한다.</h3>
+                </div>
+                <div class="q-options">
+                    <label class="option-item"><input type="radio" name="q13" value="1"><span class="opt-text">해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q13" value="2"><span class="opt-text">별로 해당되지 않는다</span></label>
+                    <label class="option-item"><input type="radio" name="q13" value="3"><span class="opt-text">어느쪽도 아니다</span></label>
+                    <label class="option-item"><input type="radio" name="q13" value="4"><span class="opt-text">조금 해당된다</span></label>
+                    <label class="option-item"><input type="radio" name="q13" value="5"><span class="opt-text">해당된다</span></label>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="submit-area scroll-reveal">
+          <button type="button" class="submit-btn" onclick="calculateScore()">
+            <span>결과 확인하기</span>
+            <span class="btn-arrow">➔</span>
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div id="resultModal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>진단 결과</h3>
+        <button class="close-btn" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="score-circle">
+          <span id="totalScore">0</span>
+          <span class="score-label">점</span>
+        </div>
+        <h4 id="resultTitle" class="result-title-text">분석 중...</h4>
+        <p id="resultDesc" class="result-desc-text"></p>
+      </div>
+      <div class="modal-footer">
+        <button class="confirm-btn" onclick="location.href='../mobile_index.html'">홈으로 돌아가기</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="social-links">
+        <a href="#" class="facebook"><img src="../../images/facebook.svg" alt="facebook"></a>
+        <a href="#" class="blog"><img src="../../images/naver_blog.svg" alt="blog"></a>
+        <a href="#" class="kakao"><img src="../../images/kakao.svg" alt="kakao"></a>
+      </div>
+      <p class="copyright">Copyright&copy;2025 by BSORI HealingAlgorithm</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/test.js"></script>
+</body>
+</html>
